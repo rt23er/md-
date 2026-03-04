@@ -1,0 +1,105 @@
+.cm-header-1 {
+  font-size: 2.4rem !important;
+}
+
+.cm-header-2 {
+  font-size: 1.8rem !important;
+}
+
+.editor-toolbar .easymde-dropdown, .editor-toolbar button {
+  font-size: 20px;
+}
+
+.EasyMDEContainer .CodeMirror {
+  height: 100vh;
+}
+
+#main {
+  display: flex;
+  margin-top: 9rem;
+  gap: 3rem;
+}
+#main #editor-container {
+  min-width: 700px;
+  width: 1400px;
+}
+#main #result {
+  flex-shrink: 0;
+  width: 530px;
+  background-image: url(../img.png);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  margin-left: 10%;
+}
+#main #result .w-e-text-container {
+  width: 80%;
+  margin: 30% auto;
+  min-height: 780px;
+  overflow-x: hidden !important;
+}
+
+.w-e-toolbar {
+  display: none !important;
+}
+
+.optionBar {
+  background-color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-bottom: 5px solid #d96262;
+  z-index: 100000;
+  padding: 10px 120px;
+  width: calc(100% - 240px);
+  align-items: center;
+  display: flex;
+}
+.optionBar button {
+  margin-right: 10px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #ec6a15;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.optionBar button:hover {
+  background-color: #be4f13;
+  transition: background-color 0.3s ease;
+}
+.optionBar button:hover:active {
+  background-color: #d37354;
+}
+.optionBar .btn1 {
+  margin-left: auto;
+}
+.optionBar input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 200px;
+  margin-right: 10px;
+}
+.optionBar input:focus {
+  outline: none;
+}
+.optionBar label {
+  font-size: 18px;
+  font-weight: bold;
+}
+.optionBar select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100px;
+  margin-right: 10px;
+}
+.optionBar select:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(239, 17, 17, 0.2);
+}
+
+/*# sourceMappingURL=index.css.map */

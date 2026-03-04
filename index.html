@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor</title>
+    <script src="js/marked.js"></script>
+    <script src="js/easymd.js"></script>
+    <script src="js/wang.js"></script>
+    <script src="js/jquery.js"></script>
+    <link rel="stylesheet" href="css/wang.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./js/easymde/dist/easymde.min.css">
+
+
+    <style>
+        #editor {
+        }
+    </style>
+
+</head>
+<body>
+<!--
+  程序功能点
+  1. 作者姓名 头像
+  2. 进度条
+  3. 自动提取 一级标题  二级标题    标题显示
+  4. 图片来源  自定义 $$  $$ 图片描述
+  5. 默认引用修改
+  6. 加粗下滑线  扩展引用  定义 $quote$  ---- 可以根据需求自定义
+  7. 修改默认引用样式
+  8. 修改默认加粗样式   -- 高亮 padding ...
+  9. 修改默认图片样式  居中
+  10. 优化中英文混排 在中英文 之间 添加空格
+
+-->
+
+
+<!-- 操作栏-->
+<!--
+
+1. 主题选择
+2. 是否显示头部日期
+3. 是否显示作者
+4. 作者名字 ---  beishan
+5. 头像  ---  在先url   // 支持上传 本地图片转化为base64
+
+
+
+
+-->
+
+<div class="optionBar">
+    <div class="option">
+        <label>
+            作者
+        </label>
+        <input type="text" id="author" value="仓恒 cangheng">
+    </div>
+
+    <div class="option">
+        <label>
+            头像
+        </label>
+        <input type="text" id="avatar"
+               value="https://img-s.msn.cn/tenant/amp/entityid/AA1zTg6S.img?w=765&h=380&q=90&m=6&f=webp&x=569&y=259&u=t">
+    </div>
+    <div class="option">
+        <label>
+            主题
+        </label>
+        <select id="theme">
+            <option value="0">红黑</option>
+            <option value="1">墨绿</option>
+            <option value="2">明亮</option>
+            <option value="3">清新</option>
+        </select>
+    </div>
+
+    <!--    是否显示时间 -->
+    <div class="option">
+        <label>
+            时间
+        </label>
+        <select id="time">
+            <option value="1">显示</option>
+            <option value="0">不显示</option>
+        </select>
+    </div>
+
+    <div class="option">
+        <label>
+            头像上传
+        </label>
+        <input type="file" id="file" accept="image/*">
+    </div>
+
+    <!--  其他扩展  如字体 字重  -->
+
+
+    <!-- 转换按钮 -->
+    <button class="btn1" onclick="convertToHtml()">Convert to HTML</button>
+    <!-- 复制按钮 -->
+    <button id="copy">Copy to WX</button>
+    <button id="copy1">Copy to MD</button>
+
+
+</div>
+
+
+<!-- EasyMDE Markdown 编辑器容器 -->
+
+<div id="main">
+
+    <div id="editor-container">
+        <textarea id="editor"></textarea>
+    </div>
+
+    <!-- 转换结果显示区域 -->
+    <div id="result"></div>
+
+
+</div>
+
+<div class="MyID"></div>
+
+<script src="js/theme.js"></script>
+<script src="js/md.js"></script>
+<script src="js/index.js"></script>
+
+</body>
+</html>

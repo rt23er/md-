@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<button onclick="copy()"> 复制</button>
+<script>
+    let str =
+        `<div style="min-height: 30vh;background-image: linear-gradient(90deg, rgba(255, 238, 204, 0.05) 3%, transparent 0), linear-gradient(1turn, rgba(255, 238, 204, 0.06) 3%, transparent 0);background-size: 20px 20px;background-position: 50%;"><p style="padding: 20px 40px !important;font-size:16px;font-weight: 400; "> </p> <p style="margin-left:20px ;font-size: 17px !important ;color: #ff8a65 !important;">summry:  这是一条摘要示例。</p><p style="padding:  20px 40px !important;font-size:16px;font-weight: 400; ">把 <strong style="padding:2px 5px ;font-weight: bold;background-color: #ff8a65 ;color: #fff !important;">md文档</strong> 文本粘贴到这里，点上面的按钮，就可以开始一键转换了，可以选择带时间模块，也可以不带。</p><span style="padding-left: 28px;font-size: 25px ;color: #ff8a65 ;font-weight:bold ;"> 1 </span><h2 style="width: 90% !important;height: 10px;border-radius: 5px;margin: 30px auto !important ;display: block;  background: linear-gradient(to right, #ff8a65 100%, #ffab91 0%)"></h2><h1 style="padding-left: 40px;color: #333   color: #68b4e4; font-weight: bold; margin: 10px 0;">特殊样式</h1><p style="padding:  20px 40px !important;font-size:16px;font-weight: 400; ">如果要将开头的段落变成引语（颜色较深），在该段文字前面加上示例摘要里的前四个字母。</p></div>`
+
+    // 创建 一个临时的textarea元素
+    function copy() {
+        const temp = document.createElement('textarea')
+        temp.value = str
+        document.body.appendChild(temp)
+        temp.select()
+        document.execCommand('copy')
+        document.body.removeChild(temp)
+    }
+
+
+</script>
+
+</body>
+</html>
